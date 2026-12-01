@@ -24,6 +24,7 @@ I have completed training in Data Science with AI and enjoy working on real-worl
 - Developed an image classification model using CNN.
 - Applied deep learning techniques to identify rice leaf diseases.
 - **Technologies:** Python, TensorFlow, CNN.
+- https://github.com/Sanjamala-Asma/Rice-leaf
 
 ### 2. Brain Connectivity Through Privacy-Preserving Spatial Model
 - Developed a privacy-preserving brain disease prediction approach.
@@ -34,6 +35,7 @@ I have completed training in Data Science with AI and enjoy working on real-worl
 - Developed a machine learning model to predict customer churn.
 - Performed data preprocessing, model training and evaluation.
 - **Technologies:** Python, Pandas, Machine Learning.
+- https://github.com/Sanjamala-Asma/No-churn-telecom
 
 ## 🎯 Career Objective
 
